@@ -12,7 +12,6 @@
                Separate 25% of the remaining 80% as a validation set (20% of the total effect)
                save 3 files
 """
-
 from pathlib import Path
 import pandas as pd
 from sklearn.model_selection import train_test_split
