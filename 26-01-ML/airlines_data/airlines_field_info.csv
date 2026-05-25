@@ -1,0 +1,9 @@
+﻿column,dtype,non_null_count,null_count,n_unique,sample_value
+Airline,object,100000,0,18,OO
+Flight,int64,100000,0,6519,6477
+AirportFrom,object,100000,0,292,SMF
+AirportTo,object,100000,0,292,LAX
+DayOfWeek,int64,100000,0,7,7
+Time,int64,100000,0,1115,881
+Length,int64,100000,0,418,85
+Delay,int64,100000,0,2,1
