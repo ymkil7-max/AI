@@ -143,7 +143,7 @@ group_size = 10
 col_w = 7   # 각 열 너비 고정 (값 6자 + 여백 1자)
 
 # 헤더
-header = f"\n{'Epoch':<6}" + "".join(f"{'E'+str(i+1):>{col_w}}" for i in range(group_size))
+header = f"{'Epoch':<6}" + "".join(f"{'E'+str(i+1):>{col_w}}" for i in range(group_size))
 print(header)
 print("-" * len(header))
 
