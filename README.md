@@ -10,3 +10,4 @@
 | [005<br/>(2026-05-13)](26-01-ML/20260513_assignment_01.md)      | It analyzes the PCA cumulative explained variance ratio to automatically select the most appropriate number of dimensions, and outputs the result of dimensionality reduction to the selected dimensions.  |
 | [006<br/>(2026-05-20)](26-01-ML/20260520_assignment_01_ver3.md) | K-Means-based Optimal Cluster Count (K) Exploration and Analysis Report  |
 | [007<br/>(2026-09-22)](26-02-DL-Advanced/20260922_assignment.md) | Binary classification with PyTorch |
+| [008<br/>(2026-09-29)](26-02-DL-Advanced/20260929_assignment_01.md) | MNIST digit classification with a small CNN |
