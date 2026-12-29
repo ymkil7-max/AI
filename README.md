@@ -15,3 +15,4 @@
 | [010<br/>(2026&#8209;10&#8209;06)](26-02-DL-Advanced/20261006_assignment_01.md) | Object detection with YOLOv8 |
 | [011<br/>(2026&#8209;10&#8209;06)](26-02-DL-Advanced/20261006_assignment_02.md) | Binary image segmentation with a mini U-Net |
 | [012<br/>(2026&#8209;10&#8209;13)](26-02-DL-Advanced/20261013_assignment_01.md) | English–Korean translation with LSTM Seq2Seq and attention |
+| [013<br/>(2026&#8209;11&#8209;03)](26-02-DL-Advanced/20261103_assignment.md) | MNIST digit generation with DCGAN |
