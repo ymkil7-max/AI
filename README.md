@@ -12,3 +12,4 @@
 | [007<br/>(2026&#8209;09&#8209;22)](26-02-DL-Advanced/20260922_assignment.md) | Binary classification with PyTorch |
 | [008<br/>(2026&#8209;09&#8209;29)](26-02-DL-Advanced/20260929_assignment_01.md) | MNIST digit classification with a small CNN |
 | [009<br/>(2026&#8209;09&#8209;29)](26-02-DL-Advanced/20260929_assignment_02.md) | Time-series forecasting with LSTM |
+| [010<br/>(2026&#8209;10&#8209;06)](26-02-DL-Advanced/20261006_assignment_01.md) | Object detection with YOLOv8 |
