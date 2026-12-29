@@ -29,7 +29,7 @@ try:
     init_logging()
 except ImportError:
     pass
-print("<20261124_assignment_01.py> Starting GPT-2 Model and Text Generation Test...")
+print("<20260922_assignment.py> Binary classification with PyTorch...")
 # Record the starting wall-clock time for optional runtime measurement.
 start_time = time.time()
 import numpy as np
