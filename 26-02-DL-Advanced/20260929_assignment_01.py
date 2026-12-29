@@ -1,5 +1,5 @@
 """
- 2026.09.29 DeepLearningAdvaanced Assigment 01
+ 2026.09.29 DeepLearningAdvaanced Assignment 01
  name   : Kil YoungMin
  desc   : 1. Load and preprocess a subset of the MNIST training dataset
               Scale image pixels to [-1, 1] using tensor conversion and normalization

@@ -1,5 +1,5 @@
 """
- 2026.09.22 DeepLearningAdvaanced Assigment 01
+ 2026.09.22 DeepLearningAdvaanced Assignment 01
  name   : Kil YoungMin
  desc   : 1. Generate a synthetic binary classification dataset
               Draw 200 samples with two standard-normal features each
